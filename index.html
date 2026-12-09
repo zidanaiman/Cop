@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zidan Aiman | Social Media &amp; Cyber Security Expert</title>
+<meta name="description" content="জিদান আইমান (Zidan Aiman) একজন আইটি স্পেশালিস্ট ও সোশ্যাল মিডিয়া সিকিউরিটি এক্সপার্ট — ফেসবুক, ইনস্টাগ্রাম ও অন্যান্য প্ল্যাটফর্মের অ্যাকাউন্ট রিকভারি, ভেরিফিকেশন, কপিরাইট ও সিকিউরিটি সমস্যার সমাধানে বিশ্বস্ত সেবা।">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://zidanaimanofc.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zidan Aiman">
+<meta property="og:title" content="Zidan Aiman | Social Media & Cyber Security Expert">
+<meta property="og:description" content="জিদান আইমান — সোশ্যাল মিডিয়া অ্যাকাউন্ট সমস্যা সমাধান ও সাইবার সিকিউরিটি সার্ভিস।">
+<meta property="og:image" content="assets/images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zidan Aiman | Social Media & Cyber Security Expert">
+<meta name="twitter:image" content="assets/images/cover.jpg">
+<link rel="icon" href="assets/images/avatar.jpg">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "Person", "name": "Zidan Aiman", "alternateName": "জিদান আইমান", "jobTitle": ["IT Specialist", "Social Media Security Expert", "Tech Video Creator"], "url": "https://zidanaimanofc.github.io/", "sameAs": ["https://www.facebook.com/zidanaimanofc"] }
+</script>
+</head>
+<body>
+<style>
+/* ===== Design tokens =====
+   Layout: sticky header, hero band, card-grid services with modal order flow, review strip, footer.
+   Palette: near-white ground + deep navy ink + black CTAs, mirroring the brand's soft-white UI-card look. */
+:root{
+  --bg:#f2f3f6; --surface:#ffffff; --surface-2:#e9ebf0;
+  --ink:#111521; --ink-soft:#565d6e; --line:#dfe2e8;
+  --navy:#1c2434; --accent:#2a3a5c; --accent-soft:#eef1f7;
+  --good:#1f8a53; --warn:#b6541c;
+  --shadow:0 1px 2px rgba(17,21,33,.04), 0 8px 24px rgba(17,21,33,.07);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1016; --surface:#171a24; --surface-2:#1f2330;
+    --ink:#eef0f5; --ink-soft:#a6acbd; --line:#2a2f3e;
+    --navy:#e7eaf2; --accent:#aebcde; --accent-soft:#1c2334;
+    --good:#52c889; --warn:#e2914f;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.4);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1016; --surface:#171a24; --surface-2:#1f2330;
+  --ink:#eef0f5; --ink-soft:#a6acbd; --line:#2a2f3e;
+  --navy:#e7eaf2; --accent:#aebcde; --accent-soft:#1c2334;
+  --good:#52c889; --warn:#e2914f;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.4);
+  color-scheme:dark;
+}
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
+@font-face{ font-family:'Hind Siliguri'; font-weight:400; font-style:normal; font-display:swap; src:url('assets/fonts/hind-siliguri-regular.woff2') format('woff2'); }
+@font-face{ font-family:'Hind Siliguri'; font-weight:500 600; font-style:normal; font-display:swap; src:url('assets/fonts/hind-siliguri-medium.woff2') format('woff2'); }
+@font-face{ font-family:'Hind Siliguri'; font-weight:700; font-style:normal; font-display:swap; src:url('assets/fonts/hind-siliguri-bold.woff2') format('woff2'); }
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Hind Siliguri','Inter',system-ui,sans-serif;
+  font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+h1,h2,h3,h4{font-family:'Space Grotesk','Hind Siliguri',sans-serif; line-height:1.18; margin:0; text-wrap:balance; letter-spacing:-.01em}
+p{margin:0}
+img{max-width:100%; display:block}
+a{color:inherit}
+button{font-family:inherit}
+.wrap{max-width:1120px; margin:0 auto}
+[hidden]{display:none!important}
+
+/* ---------- header ---------- */
+.topbar{position:sticky; top:env(safe-area-inset-top,0px); z-index:40; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:41;background:var(--bg)}
+.topbar-inner{display:flex; align-items:center; gap:10px; padding:12px 0; flex-wrap:wrap}
+.brand{display:flex; align-items:center; gap:10px; min-width:0; flex:1 1 auto}
+.brand img{width:40px; height:40px; border-radius:50%; object-fit:cover; border:2px solid var(--surface); box-shadow:var(--shadow); flex:none}
+.brand-name{font-family:'Space Grotesk'; font-weight:700; font-size:16px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand-tag{font-size:11.5px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.topnav{display:flex; align-items:center; gap:6px; margin-left:auto; flex-wrap:wrap; justify-content:flex-end}
+.theme-toggle{display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; border:1px solid var(--line); background:var(--surface); color:var(--ink-soft); cursor:pointer; flex:none}
+.theme-toggle:hover{color:var(--navy)}
+.navlink{display:none}
+@media(min-width:760px){ .navlink{display:inline-flex; padding:8px 12px; border-radius:999px; font-size:14px; font-weight:600; color:var(--ink-soft)} .navlink:hover{color:var(--ink); background:var(--surface-2)} }
+.lang-switch{display:flex; border:1px solid var(--line); border-radius:999px; padding:3px; background:var(--surface); flex:none}
+.lang-switch button{border:none; background:transparent; padding:5px 11px; border-radius:999px; font-size:12.5px; font-weight:700; color:var(--ink-soft); cursor:pointer}
+.lang-switch button.active{background:var(--navy); color:var(--bg)}
+.btn{display:inline-flex; align-items:center; gap:8px; justify-content:center; border-radius:999px; font-weight:700; cursor:pointer; border:1px solid transparent; white-space:nowrap; text-decoration:none}
+.btn-dark{background:var(--navy); color:var(--bg); padding:10px 18px; font-size:14px}
+.btn-dark:hover{opacity:.92}
+.btn-ghost{background:var(--surface); color:var(--ink); border-color:var(--line); padding:10px 16px; font-size:14px}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-sm{padding:8px 14px; font-size:13px}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.55; cursor:not-allowed}
+.icon{width:17px; height:17px; flex:none}
+
+/* ---------- hero ---------- */
+.hero{padding-top:44px; padding-bottom:40px}
+.hero-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center}
+@media(max-width:860px){ .hero-grid{grid-template-columns:1fr} }
+.eyebrow{display:inline-flex; align-items:center; gap:8px; background:var(--accent-soft); color:var(--accent); border-radius:999px; padding:6px 13px; font-size:12.5px; font-weight:700; letter-spacing:.02em}
+.hero h1{font-size:clamp(28px,4.4vw,46px); margin-top:16px}
+.hero p.lede{margin-top:16px; color:var(--ink-soft); font-size:17px; max-width:50ch}
+.hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px}
+.trustrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px}
+.trust-chip{display:flex; align-items:center; gap:8px; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:10px 14px; box-shadow:var(--shadow); font-size:13px; font-weight:600}
+.trust-chip .icon{color:var(--navy)}
+.hero-card{background:var(--surface); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); overflow:hidden}
+.hero-cover{width:100%; aspect-ratio:7/3; object-fit:cover; display:block}
+.hero-card-body{padding:18px 20px 22px}
+.hero-stats{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:4px}
+.stat b{font-family:'Space Grotesk'; font-size:19px; display:block}
+.stat span{font-size:11.5px; color:var(--ink-soft)}
+
+/* ---------- section shell ---------- */
+section{padding:46px 0; scroll-margin-top:72px}
+.section-head{max-width:640px; margin:0 auto 28px; text-align:center}
+.section-head h2{font-size:clamp(22px,3.2vw,32px)}
+.section-head p{color:var(--ink-soft); margin-top:10px; font-size:15.5px}
+.kicker{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--accent); margin-bottom:8px}
+
+/* ---------- about ---------- */
+.about-grid{display:grid; grid-template-columns:150px 1fr; gap:26px; align-items:start; background:var(--surface); border:1px solid var(--line); border-radius:22px; box-shadow:var(--shadow); padding:26px}
+@media(max-width:620px){ .about-grid{grid-template-columns:1fr; justify-items:center; text-align:center} }
+.about-photo{width:128px; height:128px; border-radius:50%; object-fit:cover; border:3px solid var(--accent-soft)}
+.about-p{color:var(--ink-soft); font-size:14.5px; margin-top:10px}
+.about-list{list-style:none; margin:16px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px}
+.about-list li{background:var(--accent-soft); color:var(--navy); border-radius:999px; padding:7px 13px; font-size:12.5px; font-weight:700}
+
+/* ---------- category tabs ---------- */
+.cat-tabs{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-bottom:20px; scroll-margin-top:90px}
+.cat-tab{border:1px solid var(--line); background:var(--surface); color:var(--ink-soft); border-radius:999px; padding:8px 16px; font-size:13px; font-weight:700; cursor:pointer}
+.cat-tab.active{background:var(--navy); color:var(--bg); border-color:var(--navy)}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+@media(max-width:860px){ .svc-grid{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:560px){ .svc-grid{grid-template-columns:1fr} }
+.svc-card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:20px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:12px; cursor:pointer; text-align:left; width:100%; font:inherit; color:inherit; transition:transform .15s ease}
+.svc-card:hover{transform:translateY(-2px)}
+.svc-ic{width:46px; height:46px; border-radius:13px; background:var(--accent-soft); display:flex; align-items:center; justify-content:center; color:var(--navy); flex:none}
+.svc-card h3{font-size:16px}
+.svc-card p{color:var(--ink-soft); font-size:13.5px; flex:1}
+.svc-card .svc-go{font-size:13px; font-weight:700; color:var(--navy); display:flex; align-items:center; gap:6px}
+
+/* ---------- reviews ---------- */
+.rev-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+@media(max-width:860px){ .rev-grid{grid-template-columns:1fr} }
+.rev-card{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:20px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:12px}
+.stars{color:#e3a919; font-size:14px; letter-spacing:2px}
+.rev-card q{font-size:14.5px; color:var(--ink); font-style:normal}
+.rev-who{display:flex; align-items:center; gap:10px; margin-top:auto}
+.rev-avatar{width:34px; height:34px; border-radius:50%; background:var(--surface-2); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:13px; color:var(--ink-soft)}
+.rev-who b{font-size:13px; display:block}
+.rev-who span{font-size:11.5px; color:var(--ink-soft)}
+.rev-note{font-size:12px; color:var(--ink-soft); background:var(--accent-soft); border-radius:10px; padding:4px 9px; display:inline-block; width:fit-content}
+.rev-cta{text-align:center; margin-top:24px}
+
+/* ---------- why / process ---------- */
+.proc-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+@media(max-width:760px){ .proc-grid{grid-template-columns:1fr 1fr} }
+.proc-card{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:18px; box-shadow:var(--shadow)}
+.proc-num{font-family:'Space Grotesk'; font-weight:700; color:var(--navy); font-size:13px; background:var(--accent-soft); width:26px; height:26px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:10px}
+.proc-card h4{font-size:14.5px}
+.proc-card p{font-size:12.5px; color:var(--ink-soft); margin-top:6px}
+
+/* ---------- contact / footer ---------- */
+.contact-band{background:var(--navy); color:var(--bg); border-radius:26px; padding:34px 26px; display:grid; grid-template-columns:1.2fr 1fr; gap:24px; align-items:center}
+@media(max-width:760px){ .contact-band{grid-template-columns:1fr} }
+.contact-band h2{color:var(--bg)}
+.contact-band p{color:color-mix(in srgb, var(--bg) 72%, transparent); margin-top:10px; font-size:14.5px}
+.contact-methods{display:flex; flex-direction:column; gap:10px}
+.contact-pill{display:flex; align-items:center; justify-content:space-between; gap:10px; background:color-mix(in srgb, var(--bg) 12%, transparent); border:1px solid color-mix(in srgb, var(--bg) 22%, transparent); border-radius:13px; padding:12px 14px}
+.contact-pill .lbl{font-size:11.5px; color:color-mix(in srgb, var(--bg) 65%, transparent)}
+.contact-pill .val{font-weight:700; font-size:14.5px; font-variant-numeric:tabular-nums}
+.copybtn{background:color-mix(in srgb, var(--bg) 16%, transparent); color:var(--bg); border:none; border-radius:9px; padding:7px 11px; font-size:12px; font-weight:700; cursor:pointer}
+footer{padding:28px 0 36px; display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; align-items:center; border-top:1px solid var(--line); margin-top:16px}
+.foot-note{font-size:12.5px; color:var(--ink-soft)}
+.foot-social{display:flex; gap:10px}
+.foot-social a{width:34px; height:34px; border-radius:50%; background:var(--surface); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; color:var(--ink-soft)}
+.foot-social a:hover{color:var(--navy); border-color:var(--navy)}
+.disclaimer{background:var(--accent-soft); border:1px dashed var(--line); border-radius:14px; padding:14px 16px; font-size:12.5px; color:var(--ink-soft); margin-top:10px}
+
+/* ---------- modal ---------- */
+.modal-backdrop{position:fixed; inset:0; background:rgba(10,12,18,.55); z-index:100; display:flex; align-items:flex-end; justify-content:center; padding:0}
+@media(min-width:720px){ .modal-backdrop{align-items:center; padding:20px} }
+.modal{background:var(--surface); width:100%; max-width:640px; max-height:92vh; overflow-y:auto; border-radius:20px 20px 0 0; box-shadow:var(--shadow); position:relative}
+@media(min-width:720px){ .modal{border-radius:20px} }
+.modal-head{position:sticky; top:0; background:var(--surface); display:flex; align-items:center; gap:12px; padding:18px 20px; border-bottom:1px solid var(--line); z-index:2}
+.modal-head .svc-ic{width:38px; height:38px; border-radius:11px}
+.modal-head h3{font-size:16.5px; flex:1}
+.modal-close{background:var(--surface-2); border:none; width:32px; height:32px; border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; color:var(--ink); flex:none}
+.modal-body{padding:18px 20px 24px; display:flex; flex-direction:column; gap:18px}
+.modal-desc{font-size:14px; color:var(--ink-soft)}
+.modal-desc ul{margin:8px 0 0; padding-left:18px; display:flex; flex-direction:column; gap:5px}
+.modal-actions{display:flex; flex-direction:column; gap:10px}
+.modal-note{font-size:12px; color:var(--ink-soft); margin-top:2px}
+.livechat-fab{position:fixed; right:18px; bottom:18px; z-index:90; display:flex; align-items:center; gap:8px; background:var(--navy); color:var(--bg); border-radius:999px; padding:13px 18px; box-shadow:var(--shadow); font-weight:700; font-size:13.5px; text-decoration:none}
+.livechat-fab:hover{filter:brightness(1.08)}
+.livechat-fab svg{width:19px; height:19px}
+@media(max-width:480px){ .livechat-fab span{display:none} .livechat-fab{padding:13px; border-radius:50%} }
+</style>
+
+<div class="topbar" id="top"><div class="wrap topbar-inner">
+  <div class="brand">
+    <img src="assets/images/avatar.jpg" alt="Zidan Aiman">
+    <div style="min-width:0">
+      <div class="brand-name">Zidan Aiman</div>
+      <div class="brand-tag" data-i18n="tag"></div>
+    </div>
+  </div>
+  <nav class="topnav">
+    <a class="navlink" href="#top" data-i18n="nav_home"></a>
+    <a class="navlink" href="#about" data-i18n="nav_about"></a>
+    <a class="navlink" href="#category" data-i18n="nav_category"></a>
+    <a class="navlink" href="#services" data-i18n="nav_services"></a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="bn" class="active">বাং</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <svg class="icon" id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon" id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" hidden><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
+    <a class="btn btn-dark" id="headerCta" href="https://www.facebook.com/zidanaimanofc" target="_blank" rel="noopener">
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+      <span data-i18n="cta_message"></span>
+    </a>
+  </nav>
+</div></div>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 9 4.6-.5 8-4 8-9V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span data-i18n="eyebrow"></span></span>
+    <h1 data-i18n="hero_h1"></h1>
+    <p class="lede" data-i18n="hero_lede"></p>
+    <div class="hero-ctas">
+      <a class="btn btn-dark" href="https://wa.me/8801613469700" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"/></svg>
+        <span data-i18n="cta_whatsapp"></span>
+      </a>
+      <a class="btn btn-ghost" href="#services">
+        <span data-i18n="cta_services"></span>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="trustrow">
+      <div class="trust-chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span data-i18n="trust1"></span></div>
+      <div class="trust-chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg><span data-i18n="trust2"></span></div>
+      <div class="trust-chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 9 4.6-.5 8-4 8-9V5l-8-3Z"/></svg><span data-i18n="trust3"></span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <img class="hero-cover" src="assets/images/cover.jpg" alt="Zidan Aiman">
+    <div class="hero-card-body">
+      <div class="hero-stats">
+        <div class="stat"><b id="statSvcCount">—</b><span data-i18n="stat2"></span></div>
+        <div class="stat"><b>24/7</b><span data-i18n="stat3"></span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="about-grid">
+    <img class="about-photo" src="assets/images/avatar.jpg" alt="Zidan Aiman">
+    <div>
+      <span class="kicker" data-i18n="about_kicker"></span>
+      <h2 data-i18n="about_h2"></h2>
+      <p class="about-p" data-i18n="about_p1"></p>
+      <p class="about-p" data-i18n="about_p2"></p>
+      <ul class="about-list" id="aboutList"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="section-head">
+    <span class="kicker" data-i18n="svc_kicker"></span>
+    <h2 data-i18n="svc_h2"></h2>
+    <p data-i18n="svc_p"></p>
+  </div>
+  <div class="cat-tabs" id="category"></div>
+  <div class="svc-grid" id="svcGrid"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head">
+    <span class="kicker" data-i18n="proc_kicker"></span>
+    <h2 data-i18n="proc_h2"></h2>
+  </div>
+  <div class="proc-grid" id="procGrid"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="section-head">
+    <span class="kicker" data-i18n="rev_kicker"></span>
+    <h2 data-i18n="rev_h2"></h2>
+    <p data-i18n="rev_p"></p>
+  </div>
+  <div class="rev-grid" id="revGrid"></div>
+  <div class="rev-cta">
+    <a class="btn btn-ghost" href="https://www.facebook.com/zidanaimanofc/reviews" target="_blank" rel="noopener"><span data-i18n="rev_cta"></span></a>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact-band">
+    <div>
+      <h2 data-i18n="contact_h2"></h2>
+      <p data-i18n="contact_p"></p>
+    </div>
+    <div class="contact-methods">
+      <div class="contact-pill">
+        <div><div class="lbl" data-i18n="contact_wa"></div><div class="val">+880 1613-469700</div></div>
+        <button class="copybtn" data-copy="+8801613469700" data-i18n="copy"></button>
+      </div>
+      <div class="contact-pill">
+        <div><div class="lbl" data-i18n="contact_fb"></div><div class="val">@zidanaimanofc</div></div>
+        <a class="btn btn-dark btn-sm" href="https://www.facebook.com/zidanaimanofc" target="_blank" rel="noopener" data-i18n="contact_open"></a>
+      </div>
+    </div>
+  </div>
+  <div class="disclaimer" data-i18n="disclaimer"></div>
+</div></section>
+</main>
+
+<footer class="wrap">
+  <div class="foot-note" data-i18n="foot_note"></div>
+  <div class="foot-social">
+    <a href="https://www.facebook.com/zidanaimanofc" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg></a>
+    <a href="https://wa.me/8801613469700" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg></a>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <div class="svc-ic" id="modalIcon"></div>
+      <h3 id="modalTitle"></h3>
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-desc" id="modalIncludes"></ul>
+      </div>
+      <div class="modal-actions">
+        <a class="btn btn-dark btn-block" id="modalWaBtn" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.1-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5.6.2 1 .4 1.3.5.6.2 1.1.1 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"/></svg>
+          <span data-i18n="modal_wa"></span>
+        </a>
+        <a class="btn btn-ghost btn-block" id="modalFbBtn" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.84c0-2.5 1.49-3.89 3.77-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+          <span data-i18n="modal_fb"></span>
+        </a>
+        <p class="modal-note" data-i18n="modal_note"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<a class="livechat-fab" href="https://m.me/zidanaimanofc" target="_blank" rel="noopener" aria-label="Live chat">
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.9 8.4 9 9 0 0 1-3.3-.6L3 21l1.7-4.1A8.4 8.4 0 1 1 21 11.5Z"/></svg>
+  <span data-i18n="livechat_label"></span>
+</a>
+
+<script>
+/* ---------- i18n ---------- */
+const i18n = {
+  bn:{
+    tag:"সোশ্যাল মিডিয়া ও সাইবার সিকিউরিটি এক্সপার্ট",
+    nav_home:"হোম", nav_about:"আমার সম্পর্কে", nav_category:"ক্যাটাগরি",
+    nav_services:"সার্ভিস", nav_reviews:"রিভিউ", nav_contact:"যোগাযোগ",
+    cta_message:"মেসেজ করুন", cta_whatsapp:"হোয়াটসঅ্যাপে কথা বলুন", cta_services:"সার্ভিস দেখুন",
+    eyebrow:"৪ লক্ষ+ মানুষের আস্থা",
+    cyber_k:"সাইবার সিকিউরিটি", cyber_h:"ডিজিটাল নিরাপত্তা ও অ্যাকাউন্ট প্রোটেকশন",
+    hero_h1:"আপনার ডিজিটাল উপস্থিতি, আমাদের দায়িত্ব",
+    hero_lede:"ফেসবুক, ইনস্টাগ্রাম ও অন্যান্য প্ল্যাটফর্মের অ্যাকাউন্ট রিকভারি, ভেরিফিকেশন, কপিরাইট ও সিকিউরিটি সমস্যার জন্য অভিজ্ঞ, বিশ্বাসযোগ্য সহায়তা — ১০০% পেইড ও প্রফেশনাল সার্ভিস।",
+    trust1:"অ্যাকাউন্ট রিকভারি", trust2:"কপিরাইট প্রোটেকশন", trust3:"সাইবার সিকিউরিটি",
+    stat2:"সার্ভিস ক্যাটাগরি", stat3:"সাপোর্ট",
+    about_kicker:"পরিচিতি", about_h2:"জিদান আইমান সম্পর্কে",
+    about_p1:"জিদান আইমান (Zidan Aiman) একজন আইটি স্পেশালিস্ট ও সোশ্যাল মিডিয়া সিকিউরিটি এক্সপার্ট, যিনি ফেসবুক, ইনস্টাগ্রাম ও অন্যান্য প্ল্যাটফর্মের অ্যাকাউন্ট রিকভারি, ভেরিফিকেশন, কপিরাইট ও ডিজিটাল সিকিউরিটি সংক্রান্ত সমস্যায় মানুষকে সহায়তা করে আসছেন।",
+    about_p2:"তিনি টেক ও সাইবার সিকিউরিটি বিষয়ে কনটেন্ট তৈরি করেন এবং @zidanaimanofc পেজের মাধ্যমে পেইড সার্ভিস হিসেবে ডিজিটাল একাউন্ট প্রোটেকশন সেবা দিয়ে থাকেন।",
+    svc_kicker:"আমাদের সার্ভিস", svc_h2:"যেসব সমস্যায় আমরা কাজ করি", svc_p:"যেকোনো একটি সার্ভিসে ট্যাপ করে বিস্তারিত দেখুন ও অর্ডার করুন।",
+    proc_kicker:"প্রসেস", proc_h2:"কীভাবে কাজ করব",
+    rev_kicker:"বিশ্বাস", rev_h2:"ক্লায়েন্টরা যা বলেন", rev_p:"নিচের উদাহরণগুলো টেমপ্লেট হিসেবে দেখানো হয়েছে — আসল রিভিউর জন্য আমাদের ফেসবুক পেজ দেখুন।",
+    rev_cta:"ফেসবুকে সব রিভিউ দেখুন",
+    contact_h2:"এখনই যোগাযোগ করুন", contact_p:"আপনার সমস্যা জানান, আমরা যত দ্রুত সম্ভব সাড়া দেব।",
+    contact_wa:"হোয়াটসঅ্যাপ", contact_fb:"ফেসবুক পেজ", contact_open:"পেজ খুলুন", copy:"কপি",
+    disclaimer:"⚠️ বিঃদ্রঃ উপরের প্রতিটি সার্ভিস সম্পূর্ণ পেইড সার্ভিস। অর্ডার করার আগে অবশ্যই যাচাই করে নিন এবং কখনো OTP বা পাসওয়ার্ড শেয়ার করবেন না।",
+    foot_note:"© 2026 Zidan Aiman · সকল সার্ভিস পেইড।",
+    modal_wa:"হোয়াটসঅ্যাপে মেসেজ করুন", modal_fb:"ফেসবুকে মেসেজ করুন", modal_note:"উপরের বাটনে চাপ দিয়ে এই সার্ভিস নিয়ে সরাসরি আমাদের মেসেজ করুন।",
+    livechat_label:"লাইভ চ্যাট"
+  },
+  en:{
+    tag:"Social Media & Cyber Security Expert",
+    nav_home:"Home", nav_about:"About", nav_category:"Category",
+    nav_services:"Services", nav_reviews:"Reviews", nav_contact:"Contact",
+    cta_message:"Message Us", cta_whatsapp:"Chat on WhatsApp", cta_services:"View Services",
+    eyebrow:"Trusted by 400K+ people",
+    cyber_k:"Cyber Security", cyber_h:"Digital Safety & Account Protection",
+    hero_h1:"Protecting Your Digital Presence",
+    hero_lede:"Experienced, verified help for Facebook, Instagram and other platform account recovery, verification, copyright and security problems — 100% paid, professional service.",
+    trust1:"Account Recovery", trust2:"Copyright Protection", trust3:"Cyber Security",
+    stat2:"Service categories", stat3:"Support",
+    about_kicker:"About", about_h2:"About Zidan Aiman",
+    about_p1:"Zidan Aiman is an IT specialist and social media security expert who helps people with account recovery, verification, copyright and digital security problems on Facebook, Instagram and other platforms.",
+    about_p2:"He creates tech and cyber-security content and offers digital account protection as a paid service through the @zidanaimanofc page.",
+    svc_kicker:"Our Services", svc_h2:"Problems we work on", svc_p:"Tap any service to see details and place an order.",
+    proc_kicker:"Process", proc_h2:"How it works",
+    rev_kicker:"Trust", rev_h2:"What clients say", rev_p:"The examples below are shown as a template — see our Facebook page for real reviews.",
+    rev_cta:"See all reviews on Facebook",
+    contact_h2:"Get in touch now", contact_p:"Tell us your problem and we'll respond as soon as possible.",
+    contact_wa:"WhatsApp", contact_fb:"Facebook Page", contact_open:"Open Page", copy:"Copy",
+    disclaimer:"⚠️ Note: every service above is a paid service. Always verify before ordering, and never share your OTP or password.",
+    foot_note:"© 2026 Zidan Aiman · All services are paid.",
+    modal_wa:"Message on WhatsApp", modal_fb:"Message on Facebook", modal_note:"Tap a button above to message us directly about this service.",
+    livechat_label:"Live Chat"
+  }
+};
+let lang = 'bn';
+
+/* ---------- data: services ---------- */
+const ICONS = {
+  shield:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 9 4.6-.5 8-4 8-9V5l-8-3Z"/></svg>',
+  check:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 12 5 5L20 6"/></svg>',
+  unlock:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.8-1.3"/></svg>',
+  lock:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+  flag:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v18"/><path d="M5 4h11l-2 4 2 4H5"/></svg>',
+  users:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M2 20c0-3.3 3-6 7-6s7 2.7 7 6"/><circle cx="17" cy="9" r="2.3"/><path d="M15.5 14c2.8.3 5 2.4 5 5"/></svg>',
+  wrench:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2 2.6-2.6Z"/></svg>',
+  insta:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>',
+  file:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 2h7l5 5v15H7Z"/><path d="M14 2v5h5"/></svg>',
+  bank:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10 12 4l9 6"/><path d="M4 10h16v10H4Z"/><path d="M9 14v3M15 14v3"/></svg>',
+  mail:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+  tiktok:'<svg class="icon" style="width:22px;height:22px" viewBox="0 0 24 24" fill="currentColor"><path d="M14 3c.3 1.9 1.6 3.3 3.5 3.6v2.6c-1.3 0-2.5-.4-3.5-1.1v6.2a5.1 5.1 0 1 1-4.4-5v2.6a2.5 2.5 0 1 0 1.9 2.4V3Z"/></svg>'
+};
+const categories = [
+  {id:'all', bn:'সকল', en:'All'},
+  {id:'facebook', bn:'ফেসবুক', en:'Facebook'},
+  {id:'instagram', bn:'ইনস্টাগ্রাম', en:'Instagram'},
+  {id:'other', bn:'অন্যান্য', en:'Other'}
+];
+const aboutTags = {
+  bn:['আইটি স্পেশালিস্ট','টেক ভিডিও ক্রিয়েটর','সোশ্যাল মিডিয়া সিকিউরিটি এক্সপার্ট','অ্যাকাউন্ট রিকভারি','কপিরাইট প্রোটেকশন'],
+  en:['IT Specialist','Tech Video Creator','Social Media Security Expert','Account Recovery','Copyright Protection']
+};
+let currentCat = 'all';
+const services = [
+  {id:'bm', icon:'shield', cat:'facebook',
+    bn:{t:'ফেসবুক বিজনেস ম্যানেজার ভেরিফিকেশন', d:'আপনার ফেসবুক বিজনেস ম্যানেজার যাচাই (ভেরিফাই) করার জন্য প্রয়োজনীয় ডকুমেন্টেশন ও প্রসেসে সহায়তা।', inc:['প্রয়োজনীয় তথ্য ও ডকুমেন্ট রিভিউ','ভেরিফিকেশন প্রসেস স্টেপ বাই স্টেপ গাইড','সমস্যা হলে পুনরায় সাবমিশনে সহায়তা']},
+    en:{t:'Facebook Business Manager Verification', d:'Help with the documentation and process needed to verify your Facebook Business Manager.', inc:['Document review and guidance','Step-by-step verification support','Help re-submitting if rejected']}},
+  {id:'ongoing', cat:'facebook', icon:'check',
+    bn:{t:'চলমান ভেরিফিকেশন', d:'আগে থেকে চলতে থাকা ভেরিফিকেশন আবেদনের অগ্রগতি পর্যবেক্ষণ ও পরবর্তী ধাপে সহায়তা।', inc:['আবেদনের অবস্থা পর্যালোচনা','পরবর্তী ধাপের গাইডলাইন','প্রয়োজনে অতিরিক্ত তথ্য প্রস্তুত']},
+    en:{t:'Ongoing Verification', d:'Help tracking the progress of an in-progress verification application and guidance on next steps.', inc:['Review current status','Guidance on next steps','Prepare extra info if requested']}},
+  {id:'fbfix', cat:'facebook', icon:'wrench',
+    bn:{t:'ফেসবুক প্রোফাইল/পেজের সমস্যা সমাধান', d:'লগইন সমস্যা, রিচ কমে যাওয়া, রেস্ট্রিকশন ও অন্যান্য সাধারণ ফেসবুক সমস্যা শনাক্ত ও সমাধান।', inc:['সমস্যা শনাক্তকরণ','প্রয়োজনীয় সেটিংস ঠিক করা','ফলো-আপ সাপোর্ট']},
+    en:{t:'Facebook Profile/Page Problem Solving', d:'Diagnose and resolve common Facebook problems — login issues, reach drops, restrictions and more.', inc:['Problem diagnosis','Settings correction','Follow-up support']}},
+  {id:'disabled', cat:'facebook', icon:'unlock',
+    bn:{t:'ডিজেবল আইডি পুনরুদ্ধার', d:'ডিজেবল হয়ে যাওয়া ফেসবুক আইডি ফিরে পেতে সঠিক আপিল প্রসেসে সহায়তা।', inc:['কারণ বিশ্লেষণ','সঠিক ডকুমেন্ট ও আপিল প্রস্তুতি','আপিল সাবমিশন গাইডলাইন']},
+    en:{t:'Disabled ID Recovery', d:'Guidance through the correct appeal process to recover a disabled Facebook account.', inc:['Cause analysis','Correct document & appeal prep','Appeal submission guidance']}},
+  {id:'locked', cat:'facebook', icon:'lock',
+    bn:{t:'লক আইডি আনলক', d:'লক হয়ে যাওয়া আইডি যাচাই করে পুনরায় সচল করতে সহায়তা।', inc:['আইডেন্টিটি ভেরিফিকেশন গাইড','সিকিউরিটি চেকআপ','পুনরায় অ্যাক্সেস কনফার্মেশন']},
+    en:{t:'Locked ID Unlock', d:'Help verifying and restoring access to a locked account.', inc:['Identity verification guidance','Security checkup','Access restoration confirmation']}},
+  {id:'fake', cat:'facebook', icon:'flag',
+    bn:{t:'ফেক/হ্যারেজমেন্ট আইডি বা পেজ ডিজেবল', d:'আপনার নামে বা অন্য কারো নামে খোলা ভুয়া/হ্যারেজমেন্ট আইডি বা পেজ রিপোর্ট করে তা ডিজেবল করানোর সঠিক প্রসেসে সহায়তা।', inc:['প্রমাণ সংগ্রহ ও রিপোর্ট প্রস্তুত','সঠিক রিপোর্টিং চ্যানেলে জমা','স্ট্যাটাস ফলো-আপ']},
+    en:{t:'Fake/Harassment ID or Page Disabling', d:'Help reporting a fake or harassing account or page through the correct process so it gets disabled.', inc:['Evidence gathering & report prep','Submission via correct channels','Status follow-up']}},
+  {id:'growth', cat:'facebook', icon:'users',
+    bn:{t:'আইডি বা পেজের ফলোয়ার বাড়ানো', d:'অর্গানিক কনটেন্ট স্ট্র্যাটেজি ও প্রমোশনের মাধ্যমে পেজ বা আইডির ফলোয়ার বৃদ্ধিতে পরামর্শ ও সহায়তা।', inc:['কনটেন্ট ও পোস্টিং পরিকল্পনা','প্রমোশন পরামর্শ','গ্রোথ মনিটরিং']},
+    en:{t:'ID/Page Follower Growth', d:'Guidance and support to grow a page or profile through organic content strategy and promotion.', inc:['Content & posting plan','Promotion guidance','Growth monitoring']}},
+  {id:'allfb', cat:'facebook', icon:'shield',
+    bn:{t:'ফেসবুক সংক্রান্ত যাবতীয় সমস্যা সমাধান', d:'উপরে না থাকা অন্য যেকোনো ফেসবুক সংক্রান্ত সমস্যায় পরামর্শ ও সহায়তা (ইনশাআল্লাহ)।', inc:['সমস্যা শুনে মূল্যায়ন','সমাধানের পথ বাতলে দেওয়া','প্রয়োজনে ধাপে ধাপে সহায়তা']},
+    en:{t:'Any Other Facebook Problem', d:'Advice and support for any other Facebook-related problem not listed above.', inc:['Listen & assess the issue','Point to the right fix','Step-by-step help if needed']}},
+  {id:'igverify', cat:'instagram', icon:'insta',
+    bn:{t:'ইনস্টাগ্রাম ভেরিফিকেশন', d:'ইনস্টাগ্রামের অফিসিয়াল ভেরিফিকেশন ক্রাইটেরিয়া অনুযায়ী আবেদন প্রস্তুত ও জমাদানে সহায়তা।', inc:['এলিজিবিলিটি চেক','আবেদন প্রস্তুতি','সাবমিশন গাইডলাইন']},
+    en:{t:'Instagram Verification', d:"Help preparing and submitting an application per Instagram's official verification criteria.", inc:['Eligibility check','Application preparation','Submission guidance']}},
+  {id:'igremove', cat:'instagram', icon:'insta',
+    bn:{t:'ইনস্টাগ্রাম একাউন্ট রিমুভ (রিপোর্ট)', d:'ভুয়া বা হ্যারেজমেন্ট ইনস্টাগ্রাম একাউন্ট রিপোর্ট করে সরানোর প্রসেসে সহায়তা।', inc:['প্রমাণসহ রিপোর্ট প্রস্তুত','জমাদান সহায়তা','ফলো-আপ']},
+    en:{t:'Instagram Account Removal (Report)', d:'Help reporting a fake or harassing Instagram account for removal through the correct process.', inc:['Evidence-based report prep','Submission support','Follow-up']}},
+  {id:'tin', cat:'other', icon:'file',
+    bn:{t:'টিআইএন সার্টিফিকেট', d:'এনবিআর-এর অনলাইন পোর্টালে ই-টিআইএন রেজিস্ট্রেশনে ধাপে ধাপে সহায়তা।', inc:['তথ্য যাচাই','ফর্ম পূরণে সহায়তা','সার্টিফিকেট ডাউনলোড গাইড']},
+    en:{t:'TIN Certificate', d:'Step-by-step help registering for an e-TIN on the NBR online portal.', inc:['Information verification','Form-filling support','Certificate download guidance']}},
+  {id:'bank', cat:'other', icon:'bank',
+    bn:{t:'ব্যাংক অ্যাকাউন্ট সেটআপ', d:'প্রয়োজনীয় কাগজপত্র ও প্রসেস বুঝে ব্যাংক অ্যাকাউন্ট খুলতে সহায়তা।', inc:['প্রয়োজনীয় কাগজপত্রের তালিকা','ব্যাংক সিলেকশন পরামর্শ','অ্যাকাউন্ট ওপেনিং গাইড']},
+    en:{t:'Bank Account Setup', d:'Guidance on required documents and the process to open a bank account.', inc:['Document checklist','Bank selection advice','Account-opening guidance']}},
+  {id:'gmail', cat:'other', icon:'mail',
+    bn:{t:'জিমেইল রিকভারি', d:'নিজের হারানো বা লক হয়ে যাওয়া জিমেইল অ্যাকাউন্ট ফিরে পেতে গুগলের অফিসিয়াল প্রসেসে সহায়তা।', inc:['রিকভারি তথ্য প্রস্তুত','গুগলের ফর্ম পূরণে সহায়তা','ফলো-আপ']},
+    en:{t:'Gmail Recovery', d:"Help recovering your own lost or locked Gmail account through Google's official process.", inc:['Recovery info preparation',"Help with Google's recovery form",'Follow-up']}},
+  {id:'tiktok', cat:'other', icon:'tiktok',
+    bn:{t:'টিকটক একাউন্ট রিমুভ (রিপোর্ট)', d:'ভুয়া বা হ্যারেজমেন্ট টিকটক একাউন্ট রিপোর্ট করে সরানোর প্রসেসে সহায়তা।', inc:['প্রমাণসহ রিপোর্ট প্রস্তুত','জমাদান সহায়তা','ফলো-আপ']},
+    en:{t:'TikTok Account Removal (Report)', d:'Help reporting a fake or harassing TikTok account for removal through the correct process.', inc:['Evidence-based report prep','Submission support','Follow-up']}}
+];
+
+const reviews = [
+  {name:'R. Ahmed', init:'RA', bn:'অনেক ধৈর্য নিয়ে পুরো প্রসেসটা বুঝিয়ে দিয়েছেন। রেসপন্সও দ্রুত ছিল।', en:'Explained the whole process patiently and responded quickly.'},
+  {name:'S. Akter', init:'SA', bn:'প্রফেশনাল সার্ভিস, সময়মতো আপডেট দিয়েছেন।', en:'Professional service, gave timely updates throughout.'},
+  {name:'M. Hasan', init:'MH', bn:'যোগাযোগ করা সহজ ছিল এবং কাজ বুঝিয়ে করেছেন।', en:'Easy to reach and walked me through everything clearly.'}
+];
+
+const process = [
+  {bn:'সার্ভিস বেছে নিন ও ফর্মে বিস্তারিত লিখুন', en:'Pick a service and fill in the details form'},
+  {bn:'হোয়াটসঅ্যাপ বা ফেসবুকে মেসেজ পাঠান', en:'Send the message via WhatsApp or Facebook'},
+  {bn:'যাচাই ও পেমেন্ট কনফার্ম করুন', en:'We verify and confirm payment'},
+  {bn:'কাজ শুরু ও স্ট্যাটাস আপডেট পান', en:'Work begins, with status updates'}
+];
+
+function t(k){ return i18n[lang][k] ?? ''; }
+
+function renderStatic(){
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key = el.getAttribute('data-i18n');
+    if(i18n[lang][key] !== undefined) el.textContent = i18n[lang][key];
+  });
+  document.documentElement.lang = lang;
+}
+
+function renderCategories(){
+  const wrap = document.getElementById('category');
+  wrap.innerHTML = categories.map(c=>`<button class="cat-tab ${c.id===currentCat?'active':''}" data-cat="${c.id}">${c[lang]}</button>`).join('');
+  wrap.querySelectorAll('.cat-tab').forEach(btn=>{
+    btn.addEventListener('click', ()=>{ currentCat = btn.getAttribute('data-cat'); renderCategories(); renderServices(); });
+  });
+}
+
+function renderServices(){
+  const grid = document.getElementById('svcGrid');
+  const list = currentCat==='all' ? services : services.filter(s=>s.cat===currentCat);
+  grid.innerHTML = list.map(s=>{
+    const c = s[lang];
+    return `<button class="svc-card" data-id="${s.id}">
+      <div class="svc-ic">${ICONS[s.icon]}</div>
+      <h3>${c.t}</h3>
+      <p>${c.d}</p>
+      <span class="svc-go">${lang==='bn'?'বিস্তারিত ও অর্ডার':'Details & order'} <svg class="icon" style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </button>`;
+  }).join('');
+  grid.querySelectorAll('.svc-card').forEach(btn=>{
+    btn.addEventListener('click', ()=> openModal(btn.getAttribute('data-id')));
+  });
+  const statEl = document.getElementById('statSvcCount');
+  if(statEl) statEl.textContent = services.length;
+}
+
+function renderAbout(){
+  document.getElementById('aboutList').innerHTML = aboutTags[lang].map(x=>`<li>${x}</li>`).join('');
+}
+
+function renderProcess(){
+  const grid = document.getElementById('procGrid');
+  grid.innerHTML = process.map((p,i)=>`<div class="proc-card"><div class="proc-num">${i+1}</div><h4>${p[lang]}</h4></div>`).join('');
+}
+
+function renderReviews(){
+  const grid = document.getElementById('revGrid');
+  grid.innerHTML = reviews.map(r=>`<div class="rev-card">
+    <div class="stars">★★★★★</div>
+    <q>${r[lang]}</q>
+    <span class="rev-note">${lang==='bn'?'নমুনা টেমপ্লেট':'sample template'}</span>
+    <div class="rev-who"><div class="rev-avatar">${r.init}</div><div><b>${r.name}</b><span>${lang==='bn'?'যাচাইকৃত ক্লায়েন্ট':'verified client'}</span></div></div>
+  </div>`).join('');
+}
+
+/* ---------- modal ---------- */
+const backdrop = document.getElementById('modalBackdrop');
+let currentService = null;
+
+function openModal(id){
+  currentService = services.find(s=>s.id===id);
+  if(!currentService) return;
+  const c = currentService[lang];
+  document.getElementById('modalIcon').innerHTML = ICONS[currentService.icon];
+  document.getElementById('modalTitle').textContent = c.t;
+  document.getElementById('modalDesc').textContent = c.d;
+  document.getElementById('modalIncludes').innerHTML = c.inc.map(x=>`<li>${x}</li>`).join('');
+  const waText = (lang==='bn' ? `আমি "${c.t}" সার্ভিসটি নিয়ে জানতে চাই।` : `I'd like to know more about the "${c.t}" service.`);
+  document.getElementById('modalWaBtn').href = 'https://wa.me/8801613469700?text=' + encodeURIComponent(waText);
+  document.getElementById('modalFbBtn').href = 'https://m.me/zidanaimanofc';
+  backdrop.hidden = false;
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  backdrop.hidden = true;
+  document.body.style.overflow='';
+}
+document.getElementById('modalClose').addEventListener('click', closeModal);
+backdrop.addEventListener('click', e=>{ if(e.target===backdrop) closeModal(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !backdrop.hidden) closeModal(); });
+
+function copyText(text, btnId){
+  const done = ()=>{
+    if(btnId){ const b=document.getElementById(btnId); const old=b.textContent; b.textContent = lang==='bn'?'কপি হয়েছে':'Copied'; setTimeout(()=>b.textContent=old,1400); }
+  };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(()=>fallbackCopy(text,done));
+  } else fallbackCopy(text,done);
+}
+function fallbackCopy(text,cb){
+  const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta); if(cb) cb();
+}
+
+document.querySelectorAll('[data-copy]').forEach(b=>{
+  b.addEventListener('click', ()=> copyText(b.getAttribute('data-copy')));
+});
+
+/* ---------- language toggle ---------- */
+document.querySelectorAll('.lang-switch button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    lang = btn.getAttribute('data-lang');
+    document.querySelectorAll('.lang-switch button').forEach(b=>b.classList.toggle('active', b===btn));
+    renderAll();
+  });
+});
+function renderAll(){
+  renderStatic();
+  renderAbout();
+  renderCategories();
+  renderServices();
+  renderProcess();
+  renderReviews();
+  if(currentService) openModal(currentService.id);
+}
+renderAll();
+
+/* ---------- theme toggle ---------- */
+(function(){
+  const root = document.documentElement;
+  const sunIcon = document.getElementById('themeIconSun');
+  const moonIcon = document.getElementById('themeIconMoon');
+  const btn = document.getElementById('themeToggle');
+  function systemPrefersDark(){
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function currentIsDark(){
+    const explicit = root.getAttribute('data-theme');
+    if(explicit === 'dark') return true;
+    if(explicit === 'light') return false;
+    return systemPrefersDark();
+  }
+  function paintIcon(){
+    const dark = currentIsDark();
+    sunIcon.hidden = dark;
+    moonIcon.hidden = !dark;
+  }
+  let saved = null;
+  try{ saved = localStorage.getItem('zaTheme'); }catch(e){}
+  if(saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  paintIcon();
+  btn.addEventListener('click', ()=>{
+    const next = currentIsDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('zaTheme', next); }catch(e){}
+    paintIcon();
+  });
+})();
+</script>
+
+</body>
+</html>
